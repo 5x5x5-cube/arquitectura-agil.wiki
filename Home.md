@@ -1,10 +1,33 @@
 ## Listado de historias de usuario 
 
-| Identificador          | Nombre       | Descripción     |
-|------------------------|--------------|-----------------|
-| HU001|  |  |
-| HU002 | |  |
-| HU003 |  |  |
-| HU004 |  |  |
-| HU005 |  |  |
-| HU006 |  |  |
+### Semana 1
+
+| Identificador          | Nombre       | Descripción     | Responsable |
+|------------------------|--------------|-----------------|-----------------|
+| HU001| Ver pedidos de Tendero en App | Como Tendero cuando ingrese al módulo de pedidos en la aplicación móvil dato que el sistema opera normalmente quiero ver el estado de mis pedidos. Esto debe suceder en menos de un segundo. | Andrés Peña |
+| HU002 | Registro de pedidos por parte de Vendedor | Como Vendedor cuando registre un nuevo pedido en la aplicación móvil dado que el sistema opera normalmente quiero conocer la fecha de entrega de los productos. Esto debe suceder en menos de 2 segundos | Andrés Peña |
+| HU003 | Consultar disponibilidad de productos en app de vendedor | Como vendedor cuando ingrese al modulo de inventario, dado que el sistema opera normalmente, quiero poder consultar la disponibilidad de los productos en tiempo real para dar información mas precisa a mis clientes. Esto debe suceder en menos de 2 segundos | Ronald Carrascal |
+| HU004 | Registro de tenderos | Como tendero cuando ingrese al modulo de tenderos, dado que el sistema opera normalmente, quiero poder registrarme en el sistema para poder gestionar mis pedidos. Esto debe suceder en menos de un segundo | Ronald Carrascal |
+| HU005 | Registrar ingreso de productos a la bodega | Como encargado de bodega, cuando registre el ingreso de nuevos productos, dado que el sistema opera normalmente, quiero que el inventario se actualice en menos de 1 segundo, para reflejar las cantidades disponibles de forma inmediata. | Fabrizio Cucina |
+| HU006 | Registrar salida de productos de la bodega | Como encargado de bodega, cuando registre la salida de productos hacia un camión, dado que el sistema opera normalmente, quiero que el inventario se actualice en menos de 1 segundo, para garantizar información precisa en tiempo real. | Fabrizio Cucina |
+| HU007 | Consultar ubicación de producto | Como encargado de bodega, cuando consulte la ubicación de un producto en la bodega, dado que el sistema opera normalmente, quiero conocer su ubicación exacta para agilizar el proceso de preparación de pedidos. Esto debe suceder en menos de un segundo. | Andrés Romero |
+| HU008 | Procesar entregas | Como encargado de logística, cuando procese múltiples entregas, dado que el sistema opera normalmente, quiero que el algoritmo calcule rutas para hasta 100 camiones. Esto debe suceder en un tiempo máximo de 10 segundos. | Andrés Romero |
+| HU009 | Generar rutas de entrega | Como encargado de logística, cuando genere las rutas de entrega para los camiones, dado que el sistema opera normalmente, quiero obtener una lista de rutas óptimas. Esto debe suceder en menos de 5 segundos. | Andrés Romero |
+| HU010 | Generar proyecciones | Como director de compras, cuando se generen las proyecciones de ventas y eventos, dado que el sistema opera normalmente, quiero recibir una recomendación de cantidad óptima de compra. Esto debe suceder en menos de 4 segundos. | Andrés Romero |
+
+### Semana 2 - Disponibilidad
+
+| Identificador          | Nombre       | Descripción     | Responsable |
+|------------------------|--------------|-----------------|-----------------|
+| HU011 | Verificar calculo de ruta | Como tendero cuando ingrese al modulo de rutas, dado que el sistema genero un error de estado de ruta, quiero poder consultar el estado de un pedido para poder tener información confiable del estado del pedido. El problema debe ser detectado y corregido en menos de 2 segundos | Ronald Carrascal |
+| HU012 | Consultas de visita en app de tendero | Como tendero cuando ingrese al modulo de tenderos, dado que el sistema opera normalmente, consultar la ruta de las visitas en un día para poder tener la información actualizada. Esto debe suceder con la disponibilidad de la aplicación en 7x24x365. | Ronald Carrascal |
+| HU013 | Calculo optimización | Como encargado de logística cuando ingrese al modulo de logística, dado que el sistema tiene 100 camiones para calculo, quiero poder calcular las rutas de los camiones para tener información eficaz de los pedidos. Esto debe suceder en periodos de 10 segundos | Ronald Carrascal |
+| HU014 | Registrar proveedor | Cuando hago clic en la opción registrar proveedor, dado que el sistema maneja múltiples solicitudes simultáneamente, yo quiero registrar un proveedor en la plataforma para que pueda vender sus productos a CCP y gestionar sus órdenes de compra, esto debe suceder en un tiempo máximo de 2 segundos. | Andrés Romero |
+| HU015 | Procesar pago | Cuando hago clic en la opción procesar pago de un pedido, dado que el sistema debe garantizar transacciones seguras y rápidas, yo quiero que la confirmación del pago sea registrada inmediatamente para evitar demoras en la validación del pedido y garantizar la entrega oportuna, esto debe suceder en un tiempo máximo de 2 segundos. | Andrés Romero |
+| HU016 | Asignar camión a ruta | Cuando hago clic en la opción asignar camión a una ruta, dado que el sistema opera con múltiples pedidos simultáneos, yo quiero que el camión más cercano sea asignado automáticamente a la ruta de entrega para optimizar el tiempo de despacho y garantizar entregas rápidas, esto debe suceder en un tiempo máximo de 3 segundos. | Andrés Romero |
+| HU017 | Actualizar inventario en bodega | Como encargado de bodega, cuando registre el ingreso o salida de productos, dado que el sistema opera de forma continua (7x24x365), quiero que la actualización del inventario se realice en menos de 1 segundo, para reflejar con precisión el estado actual de la bodega. | Fabrizio Cucina |
+| HU018 | Integrar modulo de ventas e inventario | Como administrador del sistema, cuando el módulo de compras importe la información de inventarios y ventas, dado que el sistema opera 7x24x365, quiero que la importación se realice en menos de 2 segundos, para asegurar que las decisiones de compra se basen en datos actualizados y confiables. | Fabrizio Cucina |
+| HU019 | Optimizar compras | Como administrador del sistema, cuando se ejecute el componente de cálculo para la optimización de compras, dado que el sistema debe procesar normalmente 40 peticiones por minuto, quiero que el algoritmo genere sus resultados en menos de 4 segundos de forma continua (7x24x365), para garantizar decisiones de compra oportunas y confiables. | Fabrizio Cucina |
+| HU020 | Consulta Ruta de Visitas de fuerza de ventas | Como vendedor de la fuerza de ventas, dado que el sistema opera en estado normal, quiero poder consultar la ruta de visitas programada para el día en la aplicación móvil con tiempos de desplazamiento y cambios en la ruta. Esto debe estar disponible 7x24x365. | Andrés Peña |
+| HU021 | Registro de Visitas - Fuerza de ventas | Como vendedor de la fuerza de ventas, dado que el sistema opera en estado normal, quiero registrar mis visitas a los clientes en la aplicación móvil en tiempo real. Esto debe estar disponible 7x24x365. | Andrés Peña |
+| HU022 | Creación de pedidos - fuerza de ventas | Como vendedor de la fuerza de ventas, dado que el sistema opera en estado normal, quiero poder crear pedidos en línea desde la aplicación móvil con consulta en tiempo real de la disponibilidad de productos. Esto debe estar disponible 7x24x365. | Andrés Peña |
