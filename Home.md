@@ -1,5 +1,5 @@
 ## Listado de historias de usuario 
 
 ### [Semana 1](semana_1)
-### [Semana 2](semana_2)
-### [Semana 6](semana_3)
+### [Semana 2 - Disponibilidad](semana_2)
+### [Semana 6 - Seguridad](semana_3)
